@@ -1,4 +1,4 @@
-A simple chatbot client (agent) in javascript (node.js) which reads input from terminal and use "Phi-4-reasoning" available under 
+A simple chatbot client (ai agent) in javascript (node.js) which reads input from terminal and use "Phi-4-reasoning" model available under 
 GitHub models to provide the response.
 
 usage:
